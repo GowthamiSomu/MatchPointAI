@@ -1,0 +1,11 @@
+﻿[1m============================= test session starts =============================[0m
+platform win32 -- Python 3.12.2, pytest-9.0.2, pluggy-1.6.0 -- D:\MatchPointAI\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\MatchPointAI\tests
+configfile: pytest.ini
+plugins: anyio-4.12.1, langsmith-0.6.6, asyncio-1.3.0, cov-7.0.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+[1mcollecting ... [0mcollected 112 items
+
+tests\integration\test_ingestion_pipeline\test_sackmann_full.py::TestSackmannLoaderIntegration::test_clone_repositories [32mPASSED[0m[33m [  0%][0m
+tests\integration\test_ingestion_pipeline\test_sackmann_full.py::TestSackmannLoaderIntegration::test_load_player_metadata [31mFAILED[0m[31m [  1%][0m
